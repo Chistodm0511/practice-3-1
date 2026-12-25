@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Каталог книг</title>
+</head>
+<body>
+  <h1>Каталог книг</h1>
+
+  <form id="bookForm">
+    <input name="title" placeholder="Название" required>
+    <input name="authors" placeholder="Авторы (через запятую)" required>
+    <input name="year" type="number" placeholder="Год">
+    <input name="rating" type="number" placeholder="Рейтинг">
+    <button type="submit">Добавить</button>
+  </form>
+  <div id="errorMessage"></div>
+
+  <div id="filters">
+    <input id="filterAuthor" placeholder="Фильтр по автору">
+    <input id="filterYear" type="number" placeholder="Минимальный год">
+    <button id="applyFilters">Применить</button>
+  </div>
+  <div class="filters">
+    <input id="searchInput" placeholder="Поиск по названию...">
+    <select id="sortBy">
+      <option value="year">По году (новые)</option>
+      <option value="rating">По рейтингу</option>
+    </select>
+  </div>
+
+  <div id="bookList"></div>
+
+  <h2>Моё избранное</h2>
+  <div id="wishlistContainer" class="book-list"></div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
